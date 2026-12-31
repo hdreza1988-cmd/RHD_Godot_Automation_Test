@@ -1,6 +1,6 @@
 extends Node2D
 
-const MARKER := "RHD_AUTOMATION_SMOKE_TEST: main scene started successfully."
+const MARKER := "RHD_AI_STUDIO_GDSCRIPT_EDIT_TEST: passed"
 
 func _ready() -> void:
 	print(MARKER)

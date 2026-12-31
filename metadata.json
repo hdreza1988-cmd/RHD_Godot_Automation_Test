@@ -1,0 +1,5 @@
+{
+  "name": "RHD Godot Automation Test",
+  "description": "Web canvas replica of the RHD Godot 4.8 automation smoke test scene and startup verification marker.",
+  "requestFramePermissions": []
+}
