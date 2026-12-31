@@ -1,0 +1,8 @@
+.godot/
+.import/
+.export/
+builds/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
