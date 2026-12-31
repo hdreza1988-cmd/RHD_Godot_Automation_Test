@@ -1,0 +1,17 @@
+; RHD Godot Automation Test
+; Godot 4.8 / GDScript / shared Android+iOS project baseline
+
+config_version=5
+
+[application]
+config/name="RHD Godot Automation Test"
+run/main_scene="res://scenes/main.tscn"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
