@@ -1,0 +1,36 @@
+name: Godot project validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  godot-smoke-test:
+    name: Import and run project (headless)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Godot 4.8
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: 4.8.0
+          use-dotnet: false
+
+      - name: Print Godot version
+        run: godot --version
+
+      - name: Import project and validate editor resources
+        run: godot --headless --editor --path . --quit
+
+      - name: Run main scene smoke test
+        run: godot --headless --path . --quit-after 3
